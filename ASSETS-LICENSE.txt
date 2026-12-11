@@ -1,0 +1,45 @@
+AQtion Unlimited: license for the game's art, maps and sounds
+=============================================================
+
+Copyright (c) 2026 the AQtion Unlimited project. All rights reserved.
+Contact: contact@jandalgaard.com
+
+
+What this covers
+----------------
+Everything in this package that was made for AQtion Unlimited and is not program code, such as:
+- the player models, weapon models, skins and textures
+- the maps made for the project (the villa by day and by night)
+- the new textures and skies for wfall
+- the menu and HUD art, icons, logo, sounds and configuration files
+- the AQtion Unlimited name and logo, the website's pictures and the films
+
+
+What you may do
+---------------
+- Download this package and play with it, for free, on as many computers as you like.
+- Record, stream and publish videos and screenshots of it, also on channels that earn money.
+- Link to the page you downloaded it from.
+- Change the files in your own copy for your own use.
+
+
+What you may not do without written permission
+----------------------------------------------
+- Publish, share, sell or host this package, or any file from it, anywhere else.
+- Use the files, or changed versions of them, in another game, mod, map, client, asset pack or product.
+- Say that you made them, or remove the notices.
+- Use them to train or fine-tune machine learning models.
+
+Want to use something? Ask: contact@jandalgaard.com
+
+
+What this does not cover
+------------------------
+- The programs: the client (bin\q2pro.exe) and the game library (game\action\gamex86_64.dll) are free software under the
+  GNU General Public License, version 2 or later. See LICENSE.txt. Nothing in this file limits the rights that
+  license gives you to those programs and their source code.
+- The work of others: the libraries, fonts and materials listed in THIRD-PARTY.txt have their own licenses, and the
+  original Action Quake 2 and AQtion models, maps and pictures that some files are based on belong to their authors.
+  This file takes no rights from any of them and claims none of their work.
+
+The package comes as it is, without any warranty, as far as the law allows.

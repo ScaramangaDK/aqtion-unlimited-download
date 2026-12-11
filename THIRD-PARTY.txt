@@ -1,0 +1,98 @@
+# Third-party notices
+
+The programs of AQtion Unlimited are GPL-2.0-or-later (see LICENSE.txt). Its own art, maps and sounds are not: all rights
+reserved, see ASSETS-LICENSE.txt. It builds on, and the Windows client zip ships, the
+following work by others.
+
+## Code in this repository
+
+| Component | Where | License |
+|---|---|---|
+| Quake II engine and game source (id Software) | the base of everything | GPL-2.0 |
+| q2pro (Andrey Nazarov and contributors) | the engine | GPL-2.0-or-later |
+| AQtion (the AQtion team's q2pro fork) | the engine, `src/action` | GPL-2.0-or-later |
+| Action Quake 2 / AQ2 TNG (the A-Team, the TNG team) | `src/action` | GPL-2.0 |
+| ACE bot and the AQtion bot library | `src/action/acesrc`, `src/action/botlib` | as stated in their file headers |
+| Discord Game SDK (Discord Inc.) | `extern/discord` | Discord Game SDK license (as shipped by upstream AQtion) |
+| Meson wraps (curl, jansson, libjpeg-turbo, libpng, OpenAL Soft, zlib) | `subprojects` | each project's own license |
+| AMD FidelityFX Super Resolution 1, its EASU upscaler (ported) | `src/refresh_vk/shaders/post.frag` | MIT (below) |
+
+## Libraries in the Windows client zip
+
+The client zip ships these as DLLs next to `q2pro.exe`, unmodified, as built by MSYS2.
+
+| Library | License |
+|---|---|
+| FFmpeg (avcodec, avformat, avutil, swresample, swscale) | LGPL-2.1-or-later |
+| OpenAL Soft (`soft_oal.dll`) | LGPL-2.0-or-later |
+| libcurl | curl license (MIT-style) |
+| OpenSSL (libcrypto, libssl) | Apache-2.0 |
+| nghttp2, nghttp3, ngtcp2 | MIT |
+| libssh2 | BSD-3-Clause |
+| libpsl | MIT |
+| libidn2, libunistring | LGPL-3.0-or-later or GPL-2.0-or-later |
+| libiconv, libintl (gettext runtime) | LGPL-2.1-or-later |
+| brotli | MIT |
+| zstd | BSD-3-Clause |
+| zlib | zlib license |
+| libpng | PNG Reference Library license |
+| libjpeg-turbo | IJG and BSD-3-Clause |
+| winpthreads (MinGW-w64) | MIT and BSD |
+
+Their sources are available from the projects and from MSYS2 (https://packages.msys2.org).
+
+## Fonts
+
+The menu and HUD draw text from font atlases (`assets/action/pics/aui`), rendered from these fonts. All are under
+the SIL Open Font License 1.1:
+
+- Teko
+- Share Tech Mono
+- Saira Stencil One
+- Barlow, Barlow Condensed and Barlow Semi Condensed (the AQtion Unlimited menu)
+- Anton (the AQtion Unlimited menu)
+- IBM Plex Mono
+
+The chat's letters that none of these has (Greek, Cyrillic, and Latin Extended for the console) come from two small
+subsets in `assets/action/pics/aui/fonts` (358), each with its licence beside it:
+
+- AUFallbackSans.ttf: Noto Sans SemiCondensed Medium (Google, SIL Open Font License 1.1)
+- AUFallbackMono.ttf: DejaVu Sans Mono (Bitstream Vera licence; the DejaVu changes are in the public domain)
+
+## Data
+
+- **Game data.** The maps, textures, sounds and the original models come from your own AQtion install. The client
+  zip does not ship them.
+- **glTF models.** Many models in the client zip are conversions of the Action Quake 2 / AQtion models. The model art
+  belongs to its original authors.
+- **New models.** The squad player models and the new weapon models (the MK23, the M4, the Tactical sniper) were made
+  for this project.
+- **Weapon skins.** The weapon skins (the M4 collection and the other weapons) were made for this project.
+- **The villa.** A new map made for this project. The zip has it as a beta map: not finished.
+- **wfall.** The new textures of this classic map (`textures/rs/wfall`) were made for this project after the originals'
+  layout, most of them from Poly Haven's materials (polyhaven.com, CC0); its second, cartoon set
+  (`textures/rs/wfall_night`) was drawn for this project. The map itself, its original textures and its
+  night sky (`env/mak_nightsky1_`) come from your AQtion install.
+- **Menu pictures.** The map pictures in the menu (`levelshots`) come from vrolse's AQ2-pickup-bot. They are
+  in-game screenshots of the maps, which belong to their authors.
+- **Bot data.** The bots' learned spots, weapons and routes were derived from public pickup-game demos (vrol.se).
+
+## AMD FidelityFX Super Resolution 1
+
+The Upscaling setting's FSR 1 (`r_resolution_fsr`) is a port of the EASU pass of AMD's `ffx_fsr1.h` in
+`src/refresh_vk/shaders/post.frag`, compiled into `q2pro.exe`.
+
+Copyright (c) 2021 Advanced Micro Devices, Inc. All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
