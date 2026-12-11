@@ -4,13 +4,13 @@ The 1998 classic Action Quake 2 with ray tracing, new models and a new HUD. Same
 
 ![The same game, 1998 and 2026](preview.jpg)
 
-**[Download Beta 1.0](https://github.com/ScaramangaDK/aqtion-unlimited-download/releases/latest)** | **[Guide and pictures](https://jandalgaard.com/aqtion-unlimited/)**
+**[Download Beta 1.0.1](https://github.com/ScaramangaDK/aqtion-unlimited-download/releases/latest)** | **[Guide and pictures](https://jandalgaard.com/aqtion-unlimited/)**
 
 ## How to install
 
 1. Install [AQtion on Steam](https://store.steampowered.com/app/1978800/AQtion/). It is free. Start it once and close it again.
-2. Download `AQtion-Unlimited-Beta-1.0-win64.zip` from the [latest release](https://github.com/ScaramangaDK/aqtion-unlimited-download/releases/latest) and unzip it.
-3. In Steam, right-click AQtion, choose Manage, then Browse local files. Move the folder `AQtion-Unlimited-Beta-1.0` in there, next to `action` and `baseaq`.
+2. Download `AQtion-Unlimited-Beta-1.0.1-win64.zip` from the [latest release](https://github.com/ScaramangaDK/aqtion-unlimited-download/releases/latest) and unzip it.
+3. In Steam, right-click AQtion, choose Manage, then Browse local files. Move the folder `AQtion-Unlimited-Beta-1.0.1` in there, next to `action` and `baseaq`.
 4. Open the folder and double-click `Start-AQtion-Unlimited.cmd`. Windows may warn about a program it does not know: choose More info, then Run anyway.
 
 AQtion Unlimited never changes your AQtion. To remove it, delete its folder.
