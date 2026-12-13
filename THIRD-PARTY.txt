@@ -62,7 +62,8 @@ subsets in `assets/action/pics/aui/fonts` (358), each with its licence beside it
 ## Data
 
 - **Game data.** The maps, textures, sounds and the original models come from your own AQtion install. The client
-  zip does not ship them.
+  zip does not ship them, but for the footsteps (`sound/player/step1-12.wav`): the classic Action Quake 2 steps, adjusted
+  in loudness and tone for this project. They belong to their original authors.
 - **glTF models.** Many models in the client zip are conversions of the Action Quake 2 / AQtion models. The model art
   belongs to its original authors.
 - **New models.** The squad player models and the new weapon models (the MK23, the M4, the Tactical sniper) were made
@@ -75,6 +76,12 @@ subsets in `assets/action/pics/aui/fonts` (358), each with its licence beside it
   night sky (`env/mak_nightsky1_`) come from your AQtion install.
 - **Menu pictures.** The map pictures in the menu (`levelshots`) come from vrolse's AQ2-pickup-bot. They are
   in-game screenshots of the maps, which belong to their authors.
+- **HRTF data (CIAIR).** `CIAIR_48000.mhr` next to `q2pro.exe` is the CIAIR head-related transfer function
+  database (data02) converted for OpenAL Soft. Copyright 1999 Itakura Laboratory and the Center for Integrated
+  Acoustic Information Research (CIAIR), Nagoya University; provided free of charge with no restrictions on use so long
+  as the authors are cited: Fumitada Itakura, Kazuya Takeda, Mikio Ikeda, Shoji Kajita and Takanori Nishino. See
+  T. Nishino, S. Kajita, K. Takeda and F. Itakura, "Interpolation of head related transfer functions of azimuth and
+  elevation", J. Acoust. Soc. Jpn. 57 (2001).
 - **Bot data.** The bots' learned spots, weapons and routes were derived from public pickup-game demos (vrol.se).
 
 ## AMD FidelityFX Super Resolution 1
