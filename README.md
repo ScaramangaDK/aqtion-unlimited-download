@@ -4,21 +4,23 @@ The 1998 classic Action Quake 2 with ray tracing, new models and a new HUD. Same
 
 ![The same game, 1998 and 2026](preview.jpg)
 
-**[Download Beta 1.5 for Windows 64-bit](https://github.com/ScaramangaDK/aqtion-unlimited-download/releases/download/v1.5-beta/AQtion-Unlimited-v1.5-beta-win64.zip)** | **[Installation guide](https://jandalgaard.com/aqtion-unlimited/#install)**
+**[Download Beta 1.5.1 for Windows 64-bit](https://github.com/ScaramangaDK/aqtion-unlimited-download/releases/download/v1.5.1-beta/AQtion-Unlimited-v1.5.1-beta-win64.zip)** | **[Installation guide](https://jandalgaard.com/aqtion-unlimited/#install)**
 
-**New in 1.5** — AQtion Unlimited is now standalone. The ZIP includes the game, maps and updater. No Steam installation needed.
+**Already running Beta 1.5?** Close the game and run `Update AQtion Unlimited.exe`. It downloads only what changed and leaves your `user` folder alone. Keep `AQtion.sync` beside the updater.
+
+**New in 1.5.1** — A simpler home screen, clearer spectator health bars and smoother model lighting. Spectator Xray defaults to off for new profiles. Existing settings are preserved.
 
 ## How to install
 
-1. Download the [Win64 ZIP](https://github.com/ScaramangaDK/aqtion-unlimited-download/releases/download/v1.5-beta/AQtion-Unlimited-v1.5-beta-win64.zip) and choose Extract All. Pick a new folder.
+The ZIP includes the game, maps and updater. No Steam installation needed.
+
+1. Download the [Win64 ZIP](https://github.com/ScaramangaDK/aqtion-unlimited-download/releases/download/v1.5.1-beta/AQtion-Unlimited-v1.5.1-beta-win64.zip) and choose Extract All. Pick a new folder.
 2. Open `AQtionUnlimited` and run `AQtion Unlimited.exe`.
 3. Choose **Play** and try **Practice vs bots** or **Quick match**.
 
 **Coming from 1.4.x?** Download the full ZIP once. Start the new client and quit. Copy `q2config.cfg` and `autoexec.cfg` from the previous `home/action` folder into the new `user` folder to keep your settings and binds.
 
 **Personal files** go in `user`. Choose **Help & Community → Files** to manage custom sounds and textures.
-
-**Future updates** — Close the game and run `Update AQtion Unlimited.exe`. It downloads only what changed and leaves `user` alone. Keep `AQtion.sync` beside the updater.
 
 ## Community
 
@@ -34,6 +36,6 @@ This repository hosts the Windows release.
 
 - The client and the game library are free software under the GNU General Public License, version 2 or later ([the license](licenses/GPL-2.0.txt)). They are built on Q2PRO, the AQtion engine and AQ2 TNG. For three years from a release, anyone may ask for the complete source code of these two programs and will get it for no more than the cost of sending it: write to contact@jandalgaard.com.
 - The art, models, skins, maps and sounds made for AQtion Unlimited are (c) 2026 the AQtion Unlimited project, **all rights reserved** ([ASSETS-LICENSE.txt](ASSETS-LICENSE.txt)). You may play, record and stream them. You may not publish the package or its files elsewhere, or use them in other projects.
-- The work of others in the package is listed in [THIRD-PARTY.txt](THIRD-PARTY.txt). [Library sources](https://github.com/ScaramangaDK/aqtion-unlimited-download/releases/download/v1.5-beta/AQtion-Unlimited-1.5-library-sources.zip) include FFmpeg under LGPL 2.1 or later.
+- The work of others in the package is listed in [THIRD-PARTY.txt](THIRD-PARTY.txt). [Library sources](https://github.com/ScaramangaDK/aqtion-unlimited-download/releases/download/v1.5.1-beta/AQtion-Unlimited-1.5.1-library-sources.zip) include FFmpeg under LGPL 2.1 or later.
 
 A fan project, not affiliated with id Software, Bethesda or the AQtion team.
