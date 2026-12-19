@@ -35,7 +35,7 @@ Want to use something? Ask: contact@jandalgaard.com
 
 What this does not cover
 ------------------------
-- The programs: the client (bin\q2pro.exe) and the game library (game\action\gamex86_64.dll) are free software under the
+- The programs: the client (game\bin\q2pro.exe) and the game library (game\bin\action\gamex86_64.dll) are free software under the
   GNU General Public License, version 2 or later. See LICENSE.txt. Nothing in this file limits the rights that
   license gives you to those programs and their source code.
 - The work of others: the libraries, fonts and materials listed in THIRD-PARTY.txt have their own licenses, and the

@@ -1,8 +1,16 @@
 # Third-party notices
 
-The programs of AQtion Unlimited are GPL-2.0-or-later (see LICENSE.txt). Its own art, maps and sounds are not: all rights
+The engine and game library of AQtion Unlimited are GPL-2.0-or-later (see LICENSE.txt). Its own art, maps and sounds are not: all rights
 reserved, see ASSETS-LICENSE.txt. It builds on, and the Windows client zip ships, the
 following work by others.
+
+## Source code offer
+
+For at least three years after distribution of this release, anyone may request a complete machine-readable
+copy of the corresponding source for the client and game library under the GNU GPL, including build scripts.
+Write to contact@jandalgaard.com. The charge will be no more than the cost of physically providing the copy.
+Library sources and build information are also available at
+https://github.com/ScaramangaDK/aqtion-unlimited-download/releases/tag/v1.5-beta
 
 ## Code in this repository
 
@@ -13,13 +21,17 @@ following work by others.
 | AQtion (the AQtion team's q2pro fork) | the engine, `src/action` | GPL-2.0-or-later |
 | Action Quake 2 / AQ2 TNG (the A-Team, the TNG team) | `src/action` | GPL-2.0 |
 | ACE bot and the AQtion bot library | `src/action/acesrc`, `src/action/botlib` | as stated in their file headers |
-| Discord Game SDK (Discord Inc.) | `extern/discord` | Discord Game SDK license (as shipped by upstream AQtion) |
+| Discord Game SDK (Discord Inc.) | `extern/discord` | Discord Game SDK license (optional, disabled in this build) |
 | Meson wraps (curl, jansson, libjpeg-turbo, libpng, OpenAL Soft, zlib) | `subprojects` | each project's own license |
 | AMD FidelityFX Super Resolution 1, its EASU upscaler (ported) | `src/refresh_vk/shaders/post.frag` | MIT (below) |
 
 ## Libraries in the Windows client zip
 
-The client zip ships these as DLLs next to `q2pro.exe`, unmodified, as built by MSYS2.
+Runtime DLLs sit beside game/bin/q2pro.exe. See licenses/INDEX.txt for versions and project links.
+The licenses directory also contains the accompanying copyright and license texts.
+This software uses libraries from the FFmpeg project under the LGPLv2.1 or later.
+This software is based in part on the work of the Independent JPEG Group.
+The engine uses OpenAL Soft for spatial audio. The project source archive includes build instructions.
 
 | Library | License |
 |---|---|
@@ -51,31 +63,32 @@ the SIL Open Font License 1.1:
 - Saira Stencil One
 - Barlow, Barlow Condensed and Barlow Semi Condensed (the AQtion Unlimited menu)
 - Anton (the AQtion Unlimited menu)
-- IBM Plex Mono
+- Archivo Black, Hanken Grotesk and Rajdhani
+- IBM Plex Mono (atlas credit)
 
 The chat's letters that none of these has (Greek, Cyrillic, and Latin Extended for the console) come from two small
-subsets in `assets/action/pics/aui/fonts` (358), each with its licence beside it:
+subsets in `pics/aui/fonts` inside game/unlimited/home.pkz, each with its licence beside it:
 
 - AUFallbackSans.ttf: Noto Sans SemiCondensed Medium (Google, SIL Open Font License 1.1)
 - AUFallbackMono.ttf: DejaVu Sans Mono (Bitstream Vera licence; the DejaVu changes are in the public domain)
 
 ## Data
 
-- **Game data.** The maps, textures, sounds and the original models come from your own AQtion install. The client
-  zip does not ship them, but for the footsteps (`sound/player/step1-12.wav`): the classic Action Quake 2 steps, adjusted
-  in loudness and tone for this project. They belong to their original authors.
+- **Game data.** The AQtion team provided the distribution in game/aqtion. See https://github.com/actionquake/distrib.
+  Map authors and contributors are listed in CREDITS.html and MAPS-CREDITS.txt. Original map notes remain in mapdocs
+  and in maps/docs inside game/unlimited/maps-starter.pkz. Classic footsteps were adjusted for this project.
+- **Classic player models.** Shinobi created actionmale. Hitmandaz created aqmarine based on Paranoid Marine,
+  with skin work by Suislide and part of Mr. Kill's thug skin. red13 created messiah. Original notices are in pak0.pkz.
 - **glTF models.** Many models in the client zip are conversions of the Action Quake 2 / AQtion models. The model art
   belongs to its original authors.
 - **New models.** The squad player models and the new weapon models (the MK23, the M4, the Tactical sniper) were made
   for this project.
 - **Weapon skins.** The weapon skins (the M4 collection and the other weapons) were made for this project.
-- **The villa.** A new map made for this project. The zip has it as a beta map: not finished.
+- **The villa.** Ralle / ScaramangaDK created the Villa maps and supplied the lounge track Lights… Camera… Action 1.
 - **wfall.** The new textures of this classic map (`textures/rs/wfall`) were made for this project after the originals'
   layout, most of them from Poly Haven's materials (polyhaven.com, CC0); its second, cartoon set
   (`textures/rs/wfall_night`) was drawn for this project. The map itself, its original textures and its
-  night sky (`env/mak_nightsky1_`) come from your AQtion install.
-- **Menu pictures.** The map pictures in the menu (`levelshots`) come from vrolse's AQ2-pickup-bot. They are
-  in-game screenshots of the maps, which belong to their authors.
+  night sky (`env/mak_nightsky1_`) come from the included AQtion data.
 - **HRTF data (CIAIR).** `CIAIR_48000.mhr` next to `q2pro.exe` is the CIAIR head-related transfer function
   database (data02) converted for OpenAL Soft. Copyright 1999 Itakura Laboratory and the Center for Integrated
   Acoustic Information Research (CIAIR), Nagoya University; provided free of charge with no restrictions on use so long
