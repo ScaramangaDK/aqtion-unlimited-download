@@ -4,14 +4,18 @@ The 1998 classic Action Quake 2 with ray tracing, new models and a new HUD. Same
 
 ![The same game, 1998 and 2026](preview.jpg)
 
-**[Download Beta 1.4.1](https://github.com/ScaramangaDK/aqtion-unlimited-download/releases/latest)** | **[Guide and pictures](https://jandalgaard.com/aqtion-unlimited/)**
+**[Download Beta 1.4.2](https://github.com/ScaramangaDK/aqtion-unlimited-download/releases/latest)** | **[Guide and pictures](https://jandalgaard.com/aqtion-unlimited/)**
+
+In **Settings > HUD > Messages**, choose where 12 types of messages appear. **Chat Style** lets you change the colours and size of each chat box.
 
 ## How to install
 
 1. Install [AQtion on Steam](https://store.steampowered.com/app/1978800/AQtion/). It is free. Start it once and close it again.
-2. Download `AQtion-Unlimited-Beta-1.4.1-win64.zip` from the [latest release](https://github.com/ScaramangaDK/aqtion-unlimited-download/releases/latest) and unzip it.
-3. In Steam, right-click AQtion, choose Manage, then Browse local files. Move the folder `AQtion-Unlimited-Beta-1.4.1` in there, next to `action` and `baseaq`.
+2. Download `AQtion-Unlimited-Beta-1.4.2-win64.zip` from the [latest release](https://github.com/ScaramangaDK/aqtion-unlimited-download/releases/latest) and unzip it.
+3. In Steam, right-click AQtion, choose Manage, then Browse local files. Move the folder `AQtion-Unlimited-Beta-1.4.2` in there, next to `action` and `baseaq`.
 4. Open the folder and double-click `Start-AQtion-Unlimited.cmd`. Windows may warn about a program it does not know: choose More info, then Run anyway.
+
+**Upgrading from an earlier Unlimited beta?** Close the game and unzip the new folder next to the old one. To keep your settings and binds, copy `q2config.cfg` and `autoexec.cfg` from the old folder's `home/action` to the new one's `home/action`. Keep your old folder for demos and screenshots.
 
 AQtion Unlimited never changes your AQtion. To remove it, delete its folder.
 
