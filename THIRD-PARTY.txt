@@ -10,7 +10,7 @@ For at least three years after distribution of this release, anyone may request 
 copy of the corresponding source for the client and game library under the GNU GPL, including build scripts.
 Write to contact@jandalgaard.com. The charge will be no more than the cost of physically providing the copy.
 Library sources and build information are also available at
-https://github.com/ScaramangaDK/aqtion-unlimited-download/releases/tag/v1.5.9-beta
+https://github.com/ScaramangaDK/aqtion-unlimited-download/releases/tag/v1.5.10-beta
 
 ## Code in this repository
 
